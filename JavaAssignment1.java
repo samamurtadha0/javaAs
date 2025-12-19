@@ -11,6 +11,6 @@ package com.mycompany.javaassignment1;
 public class JavaAssignment1 {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println("Hello World! - Updated Version");
     }
 }
